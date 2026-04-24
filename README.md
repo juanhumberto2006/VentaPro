@@ -1,24 +1,90 @@
-# SISTEMA DE VENTAS E INVENTARIO EN PHP y MYSQL MVC
-SISTEMA de VENTAS e INVENTARIO en PHP y MySQL, MVC y BULMA (POS - FACTURACION)
+🧾 SISTEMA DE VENTAS E INVENTARIO (POS)
+Desarrollado en PHP + MySQL bajo arquitectura MVC
+🚀 Descripción
 
-# ▶️ CURSO COMPLETO EN YOUTUBE ▶️
-<p>Aprende a programar este sistema de ventas en PHP y MySQL MVC</p>
-<a href="https://www.youtube.com/playlist?list=PLH_tVOsiVGzmLcoS0q9op-lqRjrKrQiPn" target="_blank">Ver curso en YouTube</a>
+Este proyecto es un Sistema de Punto de Venta (POS) desarrollado completamente desde cero utilizando PHP, MySQL y arquitectura MVC, enfocado en la gestión eficiente de ventas, inventario y control administrativo de negocios.
 
-# ▶️ INSTALACIÓN
-<p>1 - Copie o mueva la carpeta VENTAS a su servidor local o remoto</p>
-<p>2 - Cree una base de datos en MYSQL con el nombre de su preferencia, 
-selecciónela e importe la base de datos del sistema con phpmyadmin u otro gestor grafico de MYSQL que utilice, la base de datos se encuentra en la carpeta DB</p>
-<p>3 - Abra el archivo server.php con su editor de código favorito y configure solamente los datos del servidor. El archivo se encuentra en la carpeta “config”</p>
-<p>4 - Abra el archivo app.php con su editor de código favorito, a continuación configúrelo según su empresa y servidor. El archivo se encuentra en la carpeta “config”</p>
-<p>APP_NAME -> El nombre de su empresa u organización
-</p>
-<p>APP_URL -> La dirección URL de su servidor local (http://localhost/VENTAS/) o remoto (https://midominio/VENTAS/). 
-Importante no olvide colocar en la URL si es http o https</p>
+El sistema está diseñado para ofrecer una solución rápida, segura y escalable, permitiendo a pequeñas y medianas empresas llevar un control preciso de sus operaciones comerciales.
 
-# CUENTA POR DEFECTO
-<p>Usuario: Administrador</p>
-<p>Clave: Administrador</p>
+⚙️ Tecnologías Utilizadas
+💻 PHP (Programación Backend)
+🗄️ MySQL (Gestión de Base de Datos)
+🧩 Arquitectura MVC
+🎨 Bulma CSS (Interfaz moderna y responsiva)
+🌐 HTML5 + CSS3 + JavaScript
+✨ Características Principales
+🛒 Gestión de ventas (POS)
+📦 Control de inventario en tiempo real
+👥 Administración de usuarios
+📊 Reportes básicos de ventas
+🔐 Sistema de autenticación
+⚡ Interfaz rápida y amigable
+🧾 Facturación básica
+📦 Instalación
 
-# VIDEO DE INSTALACION
-<a href="https://youtu.be/y2HTHzBaTQE" target="_blank">Ver video en YouTube</a>
+Sigue estos pasos para ejecutar el proyecto en tu entorno local o servidor:
+
+1️⃣ Clonar o copiar el proyecto
+
+Ubica la carpeta del sistema dentro de tu servidor local (por ejemplo: htdocs en XAMPP o www en Laragon).
+
+2️⃣ Configurar la base de datos
+Crea una base de datos en MySQL con el nombre que prefieras.
+Importa el archivo .sql que se encuentra en la carpeta:
+/DB
+
+Puedes usar herramientas como phpMyAdmin, Adminer o cualquier gestor de tu preferencia.
+
+3️⃣ Configuración del servidor
+
+Dirígete al archivo:
+
+/config/server.php
+
+Y configura los siguientes parámetros:
+
+Servidor (localhost)
+Usuario de la base de datos
+Contraseña
+Nombre de la base de datos
+4️⃣ Configuración de la aplicación
+
+Edita el archivo:
+
+/config/app.php
+
+Configura lo siguiente:
+
+APP_NAME: Nombre de tu empresa o sistema
+APP_URL: URL del proyecto
+
+Ejemplo:
+
+http://localhost/ventas/
+
+o en producción:
+
+https://tudominio.com/ventas/
+🔐 Acceso por Defecto
+Usuario: Administrador
+Contraseña: Administrador
+
+⚠️ Se recomienda cambiar estas credenciales después del primer inicio de sesión.
+
+📁 Estructura del Proyecto
+
+El sistema está organizado bajo el patrón MVC:
+
+/app        → Lógica del sistema (controladores, modelos, vistas)
+/config     → Configuración general
+/DB         → Base de datos
+/public     → Archivos públicos (CSS, JS, imágenes)
+🧠 Autor
+
+Desarrollado por:
+Wilmer Enrique Maldonado Puello
+Tecnólogo en Análisis y Desarrollo de Software
+
+📌 Notas Finales
+
+Este sistema fue desarrollado como proyecto práctico con fines educativos y profesionales. Puede ser adaptado, escalado o mejorado según las necesidades del negocio.
